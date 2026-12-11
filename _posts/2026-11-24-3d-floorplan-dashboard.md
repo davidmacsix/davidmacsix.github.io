@@ -15,8 +15,9 @@ one screen and see the whole place at a glance: which lights are on, which rooms
 and battery are doing, and whether the car is plugged in. So I built a 3D model of the house and made it live.
 
 ![The finished dashboard on a winter evening]({{ "/assets/images/projects/floorplan/evening.jpg" | relative_url }})
-*An evening view. Lights glow where they're actually on, orange outlines mark the rooms that are heating, and the
-temperature, humidity and power for each room float just above its outer wall.*
+*An evening view. Lights glow where they're actually on, orange outlines mark the rooms whose radiators are heating, the
+pipes glow in the en-suite floor while its underfloor heating runs, and the temperature, humidity and power for each room
+float just above its outer wall. The weather sits in the top corner.*
 
 ## What it shows
 
